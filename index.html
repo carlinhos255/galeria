@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Galería</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-gray-900 text-white">
+
+  <!-- contenido -->
+  <main class="pt-20 ">
+
+
+    <!-- seccion galeria de imagenes -->
+    <section id="galeria" class="min-h-screen flex flex-col items-center justify-center text-center px-6">
+      <h2 class="text-3xl font-bold mb-4">Galería</h2>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+      
+        <img src="img/image.png" class="galeria-img w-full h-40 object-cover cursor-pointer">
+        <img src="img/image1.png" class="galeria-img w-full h-40 object-cover cursor-pointer">
+        <img src="img/image2.jpg" class="galeria-img w-full h-40 object-cover cursor-pointer">
+        <img src="img/image4.png" class="galeria-img w-full h-40 object-cover cursor-pointer">
+        <img src="img/image5.jpeg" class="galeria-img w-full h-40 object-cover cursor-pointer">
+        <img src="img/image6.png" class="galeria-img w-full h-40 object-cover cursor-pointer">
+        <img src="img/image7.png" class="galeria-img w-full h-40 object-cover cursor-pointer">
+        <img src="img/image8.png" class="galeria-img w-full h-40 object-cover cursor-pointer">
+        <img src="img/image9.png" class="galeria-img w-full h-40 object-cover cursor-pointer">
+
+       </div>
+
+    </section>
+
+    <div id="modal" class="hidden fixed inset-0 bg-black bg-opacity-80 flex justify-center items-center">
+        <span id="cerrar-modal">&times;</span>
+        <img id="modal-img" class="max-w-[90%] max-h-[90%]">
+        
+    </div>
+
+    <script src="js/script.js"></script>
+    
+  </main>   
+</body>
+</html>
